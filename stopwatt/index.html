@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="application/json" id="adsx_info">{"url":"https://purcchasezone.online/stopwatt","affiliate_link":"https://www.diginear.com/2K6C9GGZ/X1WLPJ6/?uid=5957","platformTracking":"smartadv","platformSource":"smartAdv","type":"tofu","product_name":"Stopwatt","language":"en","created_at":"2026-12-07T16:05:31.641Z","unique_id":"1796659531641_wazfe4fd"}</script>
+    <title>Stopwatt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Presell de topo de funil (Bridge). Redesenho de 10/10/2026: coluna única de
+           leitura, tipografia do playbook do Page (Montserrat + Nunito Sans), um botão
+           forte e cores neutras que o usuário troca no editor. */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f4f6f8;
+            color: #1f2933;
+            font-family: "Nunito Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            font-size: 17px;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .tf-page {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 20px 32px;
+        }
+
+        .tf-main {
+            background: #ffffff;
+            border: 1px solid #e4e8ec;
+            border-radius: 6px;
+            padding: 56px 64px 48px;
+            text-align: center;
+        }
+
+        .tf-accent {
+            display: block;
+            width: 48px;
+            height: 4px;
+            margin: 0 auto 28px;
+            border-radius: 2px;
+            background: #0f766e;
+        }
+
+        h1 {
+            font-family: "Montserrat", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+            font-weight: 800;
+            font-size: 2.5rem;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+            color: #111827;
+            margin: 0 auto 18px;
+            max-width: 620px;
+            text-wrap: balance;
+        }
+
+        h2 {
+            font-weight: 400;
+            font-size: 1.2rem;
+            line-height: 1.55;
+            color: #4b5563;
+            margin: 0 auto 36px;
+            max-width: 560px;
+            text-wrap: pretty;
+        }
+
+        .tf-media {
+            margin: 0 auto 36px;
+            max-width: 440px;
+        }
+
+        /* Mockup no lugar da imagem que vinha do formulário: o usuário troca no editor;
+           a moldura quadrada evita imagem achatada ou esticada. */
+        .hero-image {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            margin: 0 auto;
+            border-radius: 6px;
+            border: 1px solid #e4e8ec;
+        }
+
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            max-width: 440px;
+            min-height: 60px;
+            padding: 16px 28px;
+            border-radius: 999px;
+            background: #0f766e;
+            color: #ffffff;
+            font-family: "Montserrat", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+            line-height: 1.3;
+            text-decoration: none;
+            box-shadow: 0 6px 18px rgba(15, 118, 110, 0.25);
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .cta-button::after {
+            content: "";
+            flex: none;
+            width: 18px;
+            height: 18px;
+            background: currentColor;
+            -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 10px 24px rgba(15, 118, 110, 0.3);
+        }
+
+        .tf-benefits {
+            margin: 48px auto 0;
+            padding-top: 40px;
+            border-top: 1px solid #e4e8ec;
+            max-width: 560px;
+            text-align: left;
+        }
+
+        /* Sem itens (a IA não trouxe), a seção some. */
+        .tf-benefits:has(#benefits-list:empty) {
+            display: none;
+        }
+
+        .tf-benefits h3 {
+            font-family: "Montserrat", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+            font-weight: 700;
+            font-size: 1.35rem;
+            line-height: 1.3;
+            color: #111827;
+            text-align: center;
+            margin-bottom: 24px;
+            text-wrap: balance;
+        }
+
+        .tf-benefits ul {
+            list-style: none;
+            display: grid;
+            gap: 12px;
+        }
+
+        .tf-benefits li {
+            position: relative;
+            padding: 14px 18px 14px 52px;
+            background: #f8fafb;
+            border: 1px solid #e9edf0;
+            border-radius: 6px;
+            font-size: 1rem;
+            line-height: 1.5;
+            color: #374151;
+        }
+
+        .tf-benefits li::before {
+            content: "";
+            position: absolute;
+            left: 18px;
+            top: 50%;
+            width: 20px;
+            height: 20px;
+            margin-top: -10px;
+            border-radius: 50%;
+            background: #0f766e url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E") center / 12px no-repeat;
+        }
+
+        .tf-close {
+            margin-top: 36px;
+            text-align: center;
+        }
+
+        .disclaimer {
+            max-width: 620px;
+            margin: 28px auto 0;
+            font-size: 0.75rem;
+            line-height: 1.5;
+            color: #8a94a0;
+            text-align: center;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                background: #ffffff;
+                font-size: 16px;
+            }
+
+            .tf-page {
+                padding: 28px 18px 24px;
+            }
+
+            .tf-main {
+                border: 0;
+                padding: 0;
+            }
+
+            .tf-accent {
+                margin-bottom: 20px;
+            }
+
+            h1 {
+                font-size: 1.75rem;
+                margin-bottom: 14px;
+            }
+
+            h2 {
+                font-size: 1.05rem;
+                margin-bottom: 28px;
+            }
+
+            .tf-media {
+                margin-bottom: 28px;
+            }
+
+            .cta-button {
+                min-height: 56px;
+                font-size: 1rem;
+            }
+
+            .tf-benefits {
+                margin-top: 40px;
+                padding-top: 32px;
+            }
+
+            .tf-benefits h3 {
+                font-size: 1.2rem;
+            }
+
+            .tf-benefits li {
+                padding: 12px 14px 12px 46px;
+                font-size: 0.97rem;
+            }
+
+            .tf-benefits li::before {
+                left: 14px;
+            }
+        }
+    </style>
+
+    
+
+</head>
+<body>
+    <div class="tf-page">
+        <main class="tf-main">
+            <span class="tf-accent" aria-hidden="true"></span>
+            <h1>Are your monthly electricity bills becoming impossible to manage?</h1>
+            <h2>Discover how unstable electrical currents in your home may be driving up your costs and causing your appliances to wear out faster than they should.</h2>
+
+            <div class="tf-media">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNjAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjYwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSI2MDAiIHJ4PSI4IiBmaWxsPSIjZWVmMWYzIi8+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMzMwIiByPSIyMTAiIGZpbGw9IiNmYmZjZmMiLz48ZWxsaXBzZSBjeD0iMzAwIiBjeT0iNDk2IiByeD0iMTE3LjgiIHJ5PSIxMiIgZmlsbD0iIzJiMzEzNSIgb3BhY2l0eT0iMC4wOCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwNSAxMzApIHNjYWxlKDEpIj48cmVjdCB4PSI1MyIgeT0iMCIgd2lkdGg9Ijg0IiBoZWlnaHQ9IjQ2IiByeD0iOCIgZmlsbD0iIzJiMzEzNSIvPjxyZWN0IHg9IjM5IiB5PSIzOCIgd2lkdGg9IjExMiIgaGVpZ2h0PSIyNiIgcng9IjYiIGZpbGw9IiMyYjMxMzUiIG9wYWNpdHk9IjAuOCIvPjxyZWN0IHg9IjAiIHk9IjYwIiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjMwMCIgcng9IjI4IiBmaWxsPSIjZmJmY2ZjIiBzdHJva2U9IiMyYjMxMzUiIHN0cm9rZS1vcGFjaXR5PSIwLjE1IiBzdHJva2Utd2lkdGg9IjQiLz48cmVjdCB4PSIwIiB5PSIxMzIiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTUwIiBmaWxsPSIjZDdkZGUxIi8+PHJlY3QgeD0iMzUiIHk9IjE3MCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNCIgcng9IjciIGZpbGw9IiMyYjMxMzUiIG9wYWNpdHk9IjAuMzUiLz48cmVjdCB4PSI1MyIgeT0iMjAwIiB3aWR0aD0iODQiIGhlaWdodD0iMTIiIHJ4PSI2IiBmaWxsPSIjMmIzMTM1IiBvcGFjaXR5PSIwLjIiLz48L2c+PC9zdmc+" id="image" class="hero-image" alt="Stopwatt" width="600" height="600" style="width: 450px; max-width: 100%; height: auto;">
+            </div>
+
+            <a href="https://www.diginear.com/2K6C9GGZ/X1WLPJ6/?uid=5957" class="cta-button" data-mxhref="1">See how it works</a>
+
+            <section class="tf-benefits">
+                <h3>Common frustrations you can leave behind</h3>
+                <ul id="benefits-list"><li>Constantly rising monthly electricity bills</li><li>Unnecessary electrical energy waste in the home</li><li>Frequent electrical circuit overloads</li><li>Premature wear and tear on expensive household appliances</li><li>Difficulty understanding complex energy consumption patterns</li></ul>
+                <div class="tf-close">
+                    <a href="https://www.diginear.com/2K6C9GGZ/X1WLPJ6/?uid=5957" class="cta-button" data-mxhref="1">See how it works</a>
+                </div>
+            </section>
+        </main>
+
+        <div class="disclaimer">Affiliate disclosure: this page is an independent advertisement and is not the official website of the product or brand. If you buy through links here, I may earn a commission. This does not change the final price you pay. <a href="https://purcchasezone.online/privacy_policy.html" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">Privacy Policy</a><span class="usage-policies-separator">•</span><a href="https://purcchasezone.online/terms_of_use.html" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">Terms of Use</a></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/gh/victorkinder/cdn/tracker_min_4.js" defer></script><script>const platformAdId='sub2';window.__PRESSELL_SEQUENCE_KEYS__=["sub1","sub3","sub4"];window.__PRESSELL_KEY_MAP__={gclid:platformAdId,gbraid:platformAdId,wbraid:platformAdId,msclkid:platformAdId,fbclid:platformAdId,xcid:'sub1'};</script>
+    <script type="application/json" id="adsx_pixel">{"presellId":"u2py73873ag5","userId":"3s7mf6adbwb9"}</script>
+<script>
+  window.ADSX_PRESELL_ID = "u2py73873ag5";
+  window.ADSX_USER_ID = "3s7mf6adbwb9";
+  window.ADSX_PIXEL_HOST = "t.purcchasezone.online";
+  !function(){function n(n){try{var t=("; "+document.cookie).split("; "+n+"=");return t.length<2?null:t.pop().split(";").shift()||null}catch{return null}}var t=window.ADSX_PRESELL_ID||null,e=window.ADSX_USER_ID||null,a="string"==typeof window.ADSX_PIXEL_HOST&&/^[a-z0-9.-]+$/i.test(window.ADSX_PIXEL_HOST)?window.ADSX_PIXEL_HOST:null,i="ck_"+Date.now().toString(36)+"_"+Math.random().toString(36).slice(2,9),o=function(){try{var n=localStorage.getItem("adsx_vid");if(n)return n;var t=function(){var n="abcdefghijklmnopqrstuvwxyz0123456789",t=new Uint8Array(12);crypto.getRandomValues(t);for(var e="",a=0;a<t.length;a++)e+=n[t[a]%36];return e}();return localStorage.setItem("adsx_vid",t),t}catch{return null}}();if(t&&e&&a){window.ADSX_CLICK_ID=i;var r,c=!0===navigator.webdriver,d=!(!navigator.plugins||0!==navigator.plugins.length||navigator.languages&&0!==navigator.languages.length),l=!1;(r=900,new Promise(function(n){if("undefined"!=typeof RTCPeerConnection){var t,e=!1,a=setTimeout(function(){i(null)},r);try{t=new RTCPeerConnection({iceServers:[{urls:"stun:stun.l.google.com:19302"}]})}catch(n){return void i(null)}t.onicecandidate=function(n){var t=n.candidate&&n.candidate.candidate;if(t&&-1!==t.indexOf("typ srflx")){var e=/(\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3})/.exec(t);e&&i(e[1])}},t.createDataChannel("adsx-stun"),t.createOffer().then(function(n){return t.setLocalDescription(n)}).catch(function(){i(null)})}else n(null);function i(i){if(!e){e=!0,clearTimeout(a);try{t&&t.close()}catch(n){}n(i)}}})).then(s),document.addEventListener("pagehide",function(){s(null)}),document.addEventListener("visibilitychange",function(){"hidden"===document.visibilityState&&s(null)});var u=!1;document.addEventListener("click",function(n){if(!u){var o=n.target.closest&&n.target.closest("a[href]");if(o){var r;try{r=new URL(o.href,window.location.href)}catch(n){return}if(r.host!==window.location.host){u=!0;var c="https://"+a+"/go?"+new URLSearchParams({xcid:i,xpid:t,xuid:e}).toString();navigator.sendBeacon?navigator.sendBeacon(c):fetch(c,{method:"GET",keepalive:!0}).catch(function(){})}}}},!0)}else console.warn("[AdsX] presell_id, user_id ou host não definidos.");function s(r){l||(l=!0,function(r){var l=new URLSearchParams(window.location.search),u={};l.forEach(function(n,t){u[t]=n});var s={...u,xcid:i,xpid:t,xuid:e};r&&(s.xip4=r),c&&(s.xwd="1"),d&&(s.xhl="1"),o&&(s.xvid=o);var f=n("_fbp");f&&(s.xfbp=f);var v=n("_fbc");v&&(s.xfbc=v);var h="https://"+a+"/e?"+new URLSearchParams(s).toString();navigator.sendBeacon?navigator.sendBeacon(h):fetch(h,{method:"GET",keepalive:!0}).catch(function(){})}(r))}}();
+</script>
+</body>
+</html>
